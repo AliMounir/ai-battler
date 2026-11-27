@@ -7,6 +7,8 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![DeepInfra](https://img.shields.io/badge/DeepInfra_API-2563EB?style=flat-square)
 
+**Live-Demo:** https://ai-battler-two.vercel.app
+
 <!-- Screenshot einfügen: docs/screenshot.png -->
 
 ## Funktionen
